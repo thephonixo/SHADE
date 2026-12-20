@@ -1,0 +1,11 @@
+# Built-in bridges: relays that are on NO tracker list, shipped with the app so a brand-new user
+# whose tracker is blocked still has a way in. One per line (host:port#key, any number up to 50).
+# The user can switch them off in Settings ("Built-in bridges"); they are never copied into his own data.
+#
+# To make one: on a VPS (or any computer that can be reached from outside) run
+#     python start.py --unlisted        (or tick "Hidden bridge" in Settings)
+# and copy the "my bridge" line the page shows under Trackers / Settings.
+# Tip: use bridges on a DIFFERENT address range than your tracker - if both sit next to each other a block hits both.
+#
+# Example (replace with your own):
+# 203.0.113.20:7001#0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef

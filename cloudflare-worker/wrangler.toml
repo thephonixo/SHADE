@@ -1,0 +1,20 @@
+name = "shade-tracker"
+main = "worker.js"
+compatibility_date = "2024-11-01"
+
+[observability]
+enabled = true
+
+[[durable_objects.bindings]]
+name = "SHADE_TRACKER"
+class_name = "ShadeTrackerDO"
+
+# Free-tier compatible SQLite-backed Durable Object migration.
+# (On legacy paid accounts that prefer KV-backed DOs, change new_sqlite_classes to new_classes.)
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["ShadeTrackerDO"]
+
+# Optional: set via `wrangler secret put ADMIN_TOKEN` instead of plaintext here!
+# [vars]
+# ADMIN_TOKEN = ""
