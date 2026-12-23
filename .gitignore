@@ -1,0 +1,33 @@
+# Rust build artifacts
+target/
+**/target/
+
+# Local encrypted state & media vault
+*.state
+*.shdm
+*.shdbak
+decoy.cfg
+settings.json
+downloads/
+
+# Tracker local state
+tracker_state.json
+.shade_tracker/
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+
+# Secrets & environment
+.env
+.env.*
+.dev.vars
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.log
+*.tmp

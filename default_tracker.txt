@@ -1,0 +1,6 @@
+# Put your tracker codes here, ONE PER LINE (any number, up to 100; they are all used together).
+# Each code is printed by  python run_tracker.py --public-host YOUR.VPS.IP  on that server.
+# Users never see or type these. Users can still add/remove their own under "Trackers" in the page.
+# Example:
+# 203.0.113.10:7777#0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef
+# 198.51.100.7:7777#fedcba9876543210fedcba9876543210fedcba9876543210fedcba9876543210
